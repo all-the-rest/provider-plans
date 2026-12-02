@@ -244,7 +244,7 @@
       "name": "glm-5.1",
       "provider": "Z.ai",
       "tier": null,
-      "contextWindow": 200000,
+      "contextWindow": 202752,
       "creditPerM": {
         "input": 1,
         "cached": 0.2,
