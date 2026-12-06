@@ -336,7 +336,7 @@
       "name": "kimi-k2.7-code",
       "provider": "Moonshot AI",
       "tier": null,
-      "contextWindow": 262144,
+      "contextWindow": 256000,
       "creditPerM": {
         "input": 0.95,
         "cached": 0.19,
@@ -493,7 +493,7 @@
       "name": "nemotron-3-ultra",
       "provider": "NVIDIA",
       "tier": null,
-      "contextWindow": 131072,
+      "contextWindow": 262144,
       "creditPerM": {
         "input": 0.1,
         "cached": 0.1,
