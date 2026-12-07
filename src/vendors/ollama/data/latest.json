@@ -336,7 +336,7 @@
       "name": "kimi-k2.7-code",
       "provider": "Moonshot AI",
       "tier": null,
-      "contextWindow": 256000,
+      "contextWindow": 262144,
       "creditPerM": {
         "input": 0.95,
         "cached": 0.19,
