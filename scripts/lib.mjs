@@ -474,9 +474,10 @@ function assertHolidayCalendars() {
  * zod-Invarianten der Peak-Regel. Bewusst zusätzlich zu `peakSchema`, weil die
  * Regeln querfeldein (Tage/Fenster/Zone/Kalender) geprüft werden.
  *
- * Abweichung zur Spezifikation §1.2: `offPeak.days` darf leer sein (MiMo gilt
- * täglich — die Off-Peak-Zeit steckt dort im UTC-Fenster, nicht in Wochentagen).
- * `peak.days` bleibt nicht leer, und die Partition {1..7} wird weiter erzwungen.
+ * Historische Abweichung zur damaligen Peak-Spezifikation §1.2:
+ * `offPeak.days` darf leer sein, wenn MiMo täglich Peak hat und die Off-Peak-Zeit
+ * allein im UTC-Fenster ausgedrückt wird. Durch die erzwungene Partition muss
+ * `peak.days` dann {1..7} abdecken; `peak.days` selbst darf nie leer sein.
  */
 export function assertPeakInvariants(peak, vendorId = "?") {
   const fail = (msg) => {

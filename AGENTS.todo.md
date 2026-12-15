@@ -20,10 +20,10 @@ Quelle: manuelle Übernahme-Muster aus `~/dev/cc-price-tracker` und `~/dev/ocgo-
 - [ ] **Free-Models (Zen)** — `ocgo` `extractFreeModelsFromDocs` (`opencode.ai/docs/de/zen/`, `availableFrom`, `privacy.training=true`). In provider-plans nicht als Datenmodell vorhanden (`src/types.ts:VendorId` nur `zai|mimo|ollama`).
 - [ ] **Feingranularer Changelog** — `ocgo` Events `price_changed` (fields), `usage_changed`, `capabilities_changed`, `privacy_changed`, `free_added/removed` (zod, `validateSnapshot`/`validateChangelog`). Provider-Plans Changelog nur generisch (`src/vendors/*/data/changelog.json`), kein Field-Diff.
 - [ ] **Bonus/Privacy-Diff & stille Updates** — `ocgo` `privacySilentUpdate`/`validUntil`-still, `monthlyPricingChanged` ohne Changelog, `recomputeUsageDerived` nach Bonus. Für provider-plans analog zu prüfen (Off-Peak-Wechsel vs. Bonus).
-- [ ] **Changelog-Event für Peak-Änderungen** — `buildChangelogEntries` (`scripts/lib.mjs`) vergleicht `peak` und `holidayCalendars` **nicht**; eine geänderte Peak-Regel (Fenster/Wochentage/Faktor/Feiertage) ist damit ein **stiller** Daten-Write ohne Changelog/Release. Bewusst so (Spezifikation §6/§8), aber offen: wer Peak-Änderungen sichtbar machen will, ergänzt ein `peak_changed`-Event in `buildChangelogEntries`.
+- [ ] **Changelog-Event für Peak-Änderungen** — `buildChangelogEntries` (`scripts/lib.mjs`) vergleicht `peak` und `holidayCalendars` **nicht**; eine geänderte Peak-Regel (Fenster/Wochentage/Faktor/Feiertage) ist damit ein **stiller** Daten-Write ohne Changelog/Release. Bewusst so (Peak-Regeln werden derzeit nicht als Changelog-Events erfasst), aber offen: wer Peak-Änderungen sichtbar machen will, ergänzt ein `peak_changed`-Event in `buildChangelogEntries`.
 
 
-## Peak-Regeln datengetrieben (2026-09-30, Spezifikation `peak-spec.md` §6)
+## Peak-Regeln datengetrieben (2026-09-30; Vertrag in `src/types.ts`, Prüfungen in `scripts/lib.mjs`)
 
 Entscheidungen/Ergebnisse des Umbaus (`PeakConfig` von `windows` + `weekendOffPeak` +
 `tzOffsetMin`/`timezoneLabel` auf `timezone` + `peak.days`/`peak.windowsUtc` +
@@ -59,13 +59,14 @@ und `cc-price-tracker`.
   an die aktuellen Daten angepasst (9,308 statt 9,683; 475.300 statt 635.000 usw.). Kein
   Peak-Bezug — rein Daten-Drift.
 
-**Abweichungen zur Spezifikation (dokumentiert, kleinste semantisch korrekte Variante):**
+**Historische Schema-Abweichung (die damalige Cross-Repo-Regel ist superseded; aktuelle Validatoren sind normativ):**
 
-- **`offPeak.days` darf leer sein — repo-übergreifende Regel.** §1.2 fordert „nicht leer", §6
-  setzt für `mimo` aber `offPeak.days: []` — Widerspruch. Gültig in **allen** Tracker-Repos
-  (`ocgo`/`cc` identisch, damit niemand eine strengere Variante fährt): **`peak.days` nie leer,
-  `offPeak.days` darf leer sein**; Partition `{1..7}` bleibt erzwungen.
-- **`effectiveFrom`-Anzeige:** §2 will die Vorlaufzeit „als solche kennzeichnen". Nicht umgesetzt,
+- **Leeres `offPeak.days`:** Die frühere Aussage, dies sei in allen Trackern zulässig, ist
+  überholt. Provider Plans erlaubt `offPeak.days: []` nur wenn `peak.days` die gesamte
+  Wochenpartition `{1..7}` abdeckt (z. B. MiMo); `peak.days` selbst darf nie leer sein.
+  OCGO und CC verlangen in ihren aktuellen Producer-Schemas nichtleere Listen für beide
+  Felder. Die alte §1.2/§6-Debatte dokumentiert nur die damalige Entscheidung.
+- **`effectiveFrom`-Anzeige:** Die damalige §2-Spezifikation wollte die Vorlaufzeit „als solche kennzeichnen". Nicht umgesetzt,
   weil bei allen Vendors `effectiveFrom` in der Vergangenheit bzw. `null` ist (zustandslos) und
   eine eigene UI-Kennzeichnung außerhalb des Peak-Umbaus wäre. Verhalten ist korrekt: vor
   `effectiveFromMs` → Off-Peak.
