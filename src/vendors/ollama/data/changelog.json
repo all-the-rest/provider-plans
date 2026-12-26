@@ -1,6 +1,142 @@
 {
   "entries": [
     {
+      "id": "ollama-2026-12-26",
+      "date": "2026-12-26",
+      "changes": [
+        {
+          "de": "deepseek-v4.1-flash: input-Credits 0 → 0",
+          "en": "deepseek-v4.1-flash: input credits 0 → 0",
+          "kind": "changed"
+        },
+        {
+          "de": "deepseek-v4.1-flash: input-API-Preis $0.15 → $0.3",
+          "en": "deepseek-v4.1-flash: input API price $0.15 → $0.3",
+          "kind": "changed"
+        },
+        {
+          "de": "deepseek-v4.1-flash: cached-Credits 0 → 0",
+          "en": "deepseek-v4.1-flash: cached credits 0 → 0",
+          "kind": "changed"
+        },
+        {
+          "de": "deepseek-v4.1-flash: cached-API-Preis $0.003 → $0.006",
+          "en": "deepseek-v4.1-flash: cached API price $0.003 → $0.006",
+          "kind": "changed"
+        },
+        {
+          "de": "deepseek-v4.1-flash: output-Credits 1 → 1",
+          "en": "deepseek-v4.1-flash: output credits 1 → 1",
+          "kind": "changed"
+        },
+        {
+          "de": "deepseek-v4.1-flash: output-API-Preis $0.6 → $1.2",
+          "en": "deepseek-v4.1-flash: output API price $0.6 → $1.2",
+          "kind": "changed"
+        },
+        {
+          "de": "beam: Modell hinzugefügt (Credits/Token 1.25e-7/–/4e-7, API $0.125/–/$0.4 je 1M Token)",
+          "en": "beam: model added (credits/token 1.25e-7/–/4e-7, API $0.125/–/$0.4 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "deepseek-v4.1-flash (off-peak): Modell hinzugefügt (Credits/Token 1.5e-7/–/6e-7, API $0.15/–/$0.6 je 1M Token)",
+          "en": "deepseek-v4.1-flash (off-peak): model added (credits/token 1.5e-7/–/6e-7, API $0.15/–/$0.6 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "deepseek-v4-pro (off-peak): Modell hinzugefügt (Credits/Token 6.6e-7/–/0.00000198, API $0.66/–/$1.98 je 1M Token)",
+          "en": "deepseek-v4-pro (off-peak): model added (credits/token 6.6e-7/–/0.00000198, API $0.66/–/$1.98 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "ergo: Modell hinzugefügt (Credits/Token 0.0000011/–/0.0000033, API $1.1/–/$3.3 je 1M Token)",
+          "en": "ergo: model added (credits/token 0.0000011/–/0.0000033, API $1.1/–/$3.3 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "glm-5.4: Modell hinzugefügt (Credits/Token 0.0000014/–/0.0000044, API $1.4/–/$4.4 je 1M Token)",
+          "en": "glm-5.4: model added (credits/token 0.0000014/–/0.0000044, API $1.4/–/$4.4 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "hy4: Modell hinzugefügt (Credits/Token 8.34e-7/–/0.000002501, API $0.834/–/$2.5 je 1M Token)",
+          "en": "hy4: model added (credits/token 8.34e-7/–/0.000002501, API $0.834/–/$2.5 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "inkling-2-small: Modell hinzugefügt (Credits/Token 3e-7/–/0.000001, API $0.3/–/$1 je 1M Token)",
+          "en": "inkling-2-small: model added (credits/token 3e-7/–/0.000001, API $0.3/–/$1 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "kimi-k3.1-pro: Modell hinzugefügt (Credits/Token 0.000002/–/0.00001, API $2/–/$10 je 1M Token)",
+          "en": "kimi-k3.1-pro: model added (credits/token 0.000002/–/0.00001, API $2/–/$10 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "mimo-v2.6-flash: Modell hinzugefügt (Credits/Token 1.4e-7/–/2.8e-7, API $0.14/–/$0.28 je 1M Token)",
+          "en": "mimo-v2.6-flash: model added (credits/token 1.4e-7/–/2.8e-7, API $0.14/–/$0.28 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "mimo-v2.6-pro: Modell hinzugefügt (Credits/Token 4.35e-7/–/8.7e-7, API $0.435/–/$0.87 je 1M Token)",
+          "en": "mimo-v2.6-pro: model added (credits/token 4.35e-7/–/8.7e-7, API $0.435/–/$0.87 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "minimax-m3.1-flash: Modell hinzugefügt (Credits/Token 1.5e-7/–/6e-7, API $0.15/–/$0.6 je 1M Token)",
+          "en": "minimax-m3.1-flash: model added (credits/token 1.5e-7/–/6e-7, API $0.15/–/$0.6 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "mistral-large-4: Modell hinzugefügt (Credits/Token 7e-7/–/0.0000021, API $0.7/–/$2.1 je 1M Token)",
+          "en": "mistral-large-4: model added (credits/token 7e-7/–/0.0000021, API $0.7/–/$2.1 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "muse-spark-open: Modell hinzugefügt (Credits/Token 0.00000125/–/0.00000425, API $1.25/–/$4.25 je 1M Token)",
+          "en": "muse-spark-open: model added (credits/token 0.00000125/–/0.00000425, API $1.25/–/$4.25 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "nemotron-3.5-super: Modell hinzugefügt (Credits/Token 1.9e-7/–/6.3e-7, API $0.19/–/$0.63 je 1M Token)",
+          "en": "nemotron-3.5-super: model added (credits/token 1.9e-7/–/6.3e-7, API $0.19/–/$0.63 per 1M tokens)",
+          "kind": "added"
+        },
+        {
+          "de": "deepseek-v4-flash: Modell entfernt (Credits/Token 4.4e-7/–/0.00000132, API $0.22/–/$0.66 je 1M Token)",
+          "en": "deepseek-v4-flash: model removed (credits/token 4.4e-7/–/0.00000132, API $0.22/–/$0.66 per 1M tokens)",
+          "kind": "removed"
+        },
+        {
+          "de": "glm-5.1: Modell entfernt (Credits/Token 0.000001/–/0.0000032, API $1/–/$3.2 je 1M Token)",
+          "en": "glm-5.1: model removed (credits/token 0.000001/–/0.0000032, API $1/–/$3.2 per 1M tokens)",
+          "kind": "removed"
+        },
+        {
+          "de": "minimax-m2.7: Modell entfernt (Credits/Token 3e-7/–/0.0000012, API $0.3/–/$1.2 je 1M Token)",
+          "en": "minimax-m2.7: model removed (credits/token 3e-7/–/0.0000012, API $0.3/–/$1.2 per 1M tokens)",
+          "kind": "removed"
+        },
+        {
+          "de": "mistral-large-3: Modell entfernt (Credits/Token 5e-7/–/0.0000015, API $0.5/–/$1.5 je 1M Token)",
+          "en": "mistral-large-3: model removed (credits/token 5e-7/–/0.0000015, API $0.5/–/$1.5 per 1M tokens)",
+          "kind": "removed"
+        },
+        {
+          "de": "nemotron-3-nano: Modell entfernt (Credits/Token 6e-8/–/2.4e-7, API $0.06/–/$0.24 je 1M Token)",
+          "en": "nemotron-3-nano: model removed (credits/token 6e-8/–/2.4e-7, API $0.06/–/$0.24 per 1M tokens)",
+          "kind": "removed"
+        },
+        {
+          "de": "qwen3.5:397b: Modell entfernt (Credits/Token 6e-7/–/0.0000036, API $0.6/–/$3.6 je 1M Token)",
+          "en": "qwen3.5:397b: model removed (credits/token 6e-7/–/0.0000036, API $0.6/–/$3.6 per 1M tokens)",
+          "kind": "removed"
+        }
+      ]
+    },
+    {
       "id": "ollama-2026-09-03",
       "date": "2026-09-03",
       "changes": [

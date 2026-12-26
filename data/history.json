@@ -39050,6 +39050,719 @@
         },
         "effectiveFromMs": null
       }
+    },
+    {
+      "vendorId": "ollama",
+      "sourceUrls": [
+        "https://ollama.com/pricing"
+      ],
+      "plans": [
+        {
+          "id": "pro",
+          "name": "Pro",
+          "kind": "monthly",
+          "priceMonthly": 20,
+          "priceQuarterlyMonthly": null,
+          "priceYearlyMonthly": 16.67,
+          "credits5h": null,
+          "creditsWeekly": null,
+          "creditsMonthly": 60,
+          "notes": "Jahr $200 (16.67/mo)",
+          "sourceUrl": "https://ollama.com/pricing"
+        },
+        {
+          "id": "max",
+          "name": "Max",
+          "kind": "monthly",
+          "priceMonthly": 100,
+          "priceQuarterlyMonthly": null,
+          "priceYearlyMonthly": null,
+          "credits5h": null,
+          "creditsWeekly": null,
+          "creditsMonthly": 300,
+          "notes": null,
+          "sourceUrl": "https://ollama.com/pricing"
+        }
+      ],
+      "models": [
+        {
+          "id": "beam",
+          "name": "beam",
+          "provider": "Ollama Cloud",
+          "tier": null,
+          "contextWindow": 1048576,
+          "creditPerM": {
+            "input": 0.125,
+            "cached": 0.015,
+            "output": 0.4
+          },
+          "apiPrice": {
+            "input": 0.125,
+            "cached": 0.015,
+            "output": 0.4
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "deepseek-v4.1-flash",
+          "provider": "OpenCode Go",
+          "tier": null,
+          "contextWindow": 1000000,
+          "creditPerM": {
+            "input": 0.3,
+            "cached": 0.006,
+            "output": 1.2
+          },
+          "apiPrice": {
+            "input": 0.3,
+            "cached": 0.006,
+            "output": 1.2
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "deepseek-v4.1-flash (off-peak)",
+          "name": "deepseek-v4.1-flash (off-peak)",
+          "provider": null,
+          "tier": null,
+          "contextWindow": null,
+          "creditPerM": {
+            "input": 0.15,
+            "cached": 0.003,
+            "output": 0.6
+          },
+          "apiPrice": {
+            "input": 0.15,
+            "cached": 0.003,
+            "output": 0.6
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "deepseek-v4-pro",
+          "name": "deepseek-v4-pro",
+          "provider": "DeepSeek",
+          "tier": null,
+          "contextWindow": 1000000,
+          "creditPerM": {
+            "input": 1.32,
+            "cached": 0.044,
+            "output": 3.96
+          },
+          "apiPrice": {
+            "input": 1.32,
+            "cached": 0.044,
+            "output": 3.96
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "deepseek-v4-pro (off-peak)",
+          "name": "deepseek-v4-pro (off-peak)",
+          "provider": null,
+          "tier": null,
+          "contextWindow": null,
+          "creditPerM": {
+            "input": 0.66,
+            "cached": 0.022,
+            "output": 1.98
+          },
+          "apiPrice": {
+            "input": 0.66,
+            "cached": 0.022,
+            "output": 1.98
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "ergo",
+          "name": "ergo",
+          "provider": "Synthetic",
+          "tier": null,
+          "contextWindow": 524288,
+          "creditPerM": {
+            "input": 1.1,
+            "cached": 0.033,
+            "output": 3.3
+          },
+          "apiPrice": {
+            "input": 1.1,
+            "cached": 0.033,
+            "output": 3.3
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "gemma4",
+          "name": "gemma4",
+          "provider": "Google",
+          "tier": null,
+          "contextWindow": 262144,
+          "creditPerM": {
+            "input": 0.14,
+            "cached": 0.05,
+            "output": 0.4
+          },
+          "apiPrice": {
+            "input": 0.14,
+            "cached": 0.05,
+            "output": 0.4
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "glm-5.4",
+          "name": "glm-5.4",
+          "provider": "Z.ai",
+          "tier": null,
+          "contextWindow": 1000000,
+          "creditPerM": {
+            "input": 1.4,
+            "cached": 0.26,
+            "output": 4.4
+          },
+          "apiPrice": {
+            "input": 1.4,
+            "cached": 0.26,
+            "output": 4.4
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "glm-5.3",
+          "name": "glm-5.3",
+          "provider": "Z.ai",
+          "tier": null,
+          "contextWindow": 1000000,
+          "creditPerM": {
+            "input": 1.4,
+            "cached": 0.26,
+            "output": 4.4
+          },
+          "apiPrice": {
+            "input": 1.4,
+            "cached": 0.26,
+            "output": 4.4
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "glm-5.3-flash",
+          "name": "glm-5.3-flash",
+          "provider": "Z.ai",
+          "tier": null,
+          "contextWindow": 1000000,
+          "creditPerM": {
+            "input": 0.15,
+            "cached": 0.03,
+            "output": 0.5
+          },
+          "apiPrice": {
+            "input": 0.15,
+            "cached": 0.03,
+            "output": 0.5
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "glm-5.2",
+          "name": "glm-5.2",
+          "provider": "Z.ai",
+          "tier": null,
+          "contextWindow": 1000000,
+          "creditPerM": {
+            "input": 1.4,
+            "cached": 0.26,
+            "output": 4.4
+          },
+          "apiPrice": {
+            "input": 1.4,
+            "cached": 0.26,
+            "output": 4.4
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "gpt-oss:120b",
+          "name": "gpt-oss:120b",
+          "provider": "OpenAI",
+          "tier": null,
+          "contextWindow": 131072,
+          "creditPerM": {
+            "input": 0.15,
+            "cached": 0.014,
+            "output": 0.6
+          },
+          "apiPrice": {
+            "input": 0.15,
+            "cached": 0.014,
+            "output": 0.6
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "gpt-oss:20b",
+          "name": "gpt-oss:20b",
+          "provider": "OpenAI",
+          "tier": null,
+          "contextWindow": 131072,
+          "creditPerM": {
+            "input": 0.07,
+            "cached": 0.035,
+            "output": 0.3
+          },
+          "apiPrice": {
+            "input": 0.07,
+            "cached": 0.035,
+            "output": 0.3
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "hy4",
+          "name": "hy4",
+          "provider": "OpenCode Go",
+          "tier": null,
+          "contextWindow": 1048576,
+          "creditPerM": {
+            "input": 0.834,
+            "cached": 0.042,
+            "output": 2.501
+          },
+          "apiPrice": {
+            "input": 0.834,
+            "cached": 0.042,
+            "output": 2.501
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "inkling-2-small",
+          "name": "inkling-2-small",
+          "provider": "Thinkingmachines",
+          "tier": null,
+          "contextWindow": 1048576,
+          "creditPerM": {
+            "input": 0.3,
+            "cached": 0.03,
+            "output": 1
+          },
+          "apiPrice": {
+            "input": 0.3,
+            "cached": 0.03,
+            "output": 1
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "kimi-k3.1-pro",
+          "provider": "OpenCode Go",
+          "tier": null,
+          "contextWindow": 1048576,
+          "creditPerM": {
+            "input": 2,
+            "cached": 0.2,
+            "output": 10
+          },
+          "apiPrice": {
+            "input": 2,
+            "cached": 0.2,
+            "output": 10
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "kimi-k3",
+          "name": "kimi-k3",
+          "provider": "Moonshot AI",
+          "tier": null,
+          "contextWindow": 1048576,
+          "creditPerM": {
+            "input": 3,
+            "cached": 0.3,
+            "output": 15
+          },
+          "apiPrice": {
+            "input": 3,
+            "cached": 0.3,
+            "output": 15
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "kimi-k2.7-code",
+          "name": "kimi-k2.7-code",
+          "provider": "Moonshot AI",
+          "tier": null,
+          "contextWindow": 262144,
+          "creditPerM": {
+            "input": 0.95,
+            "cached": 0.19,
+            "output": 4
+          },
+          "apiPrice": {
+            "input": 0.95,
+            "cached": 0.19,
+            "output": 4
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "kimi-k2.6",
+          "name": "kimi-k2.6",
+          "provider": "Moonshot AI",
+          "tier": null,
+          "contextWindow": 262144,
+          "creditPerM": {
+            "input": 0.95,
+            "cached": 0.16,
+            "output": 4
+          },
+          "apiPrice": {
+            "input": 0.95,
+            "cached": 0.16,
+            "output": 4
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "mimo-v2.6-flash",
+          "name": "mimo-v2.6-flash",
+          "provider": "Xiaomi",
+          "tier": null,
+          "contextWindow": 1048576,
+          "creditPerM": {
+            "input": 0.14,
+            "cached": 0.0028,
+            "output": 0.28
+          },
+          "apiPrice": {
+            "input": 0.14,
+            "cached": 0.0028,
+            "output": 0.28
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "mimo-v2.6-pro",
+          "name": "mimo-v2.6-pro",
+          "provider": "Xiaomi",
+          "tier": null,
+          "contextWindow": 1048576,
+          "creditPerM": {
+            "input": 0.435,
+            "cached": 0.0036,
+            "output": 0.87
+          },
+          "apiPrice": {
+            "input": 0.435,
+            "cached": 0.0036,
+            "output": 0.87
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "minimax-m3.1-flash",
+          "name": "minimax-m3.1-flash",
+          "provider": "OpenCode Go",
+          "tier": null,
+          "contextWindow": 1000000,
+          "creditPerM": {
+            "input": 0.15,
+            "cached": 0.015,
+            "output": 0.6
+          },
+          "apiPrice": {
+            "input": 0.15,
+            "cached": 0.015,
+            "output": 0.6
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "minimax-m3",
+          "name": "minimax-m3",
+          "provider": "MiniMax",
+          "tier": null,
+          "contextWindow": 1000000,
+          "creditPerM": {
+            "input": 0.6,
+            "cached": 0.12,
+            "output": 2.4
+          },
+          "apiPrice": {
+            "input": 0.6,
+            "cached": 0.12,
+            "output": 2.4
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "mistral-large-4",
+          "name": "mistral-large-4",
+          "provider": "OpenCode",
+          "tier": null,
+          "contextWindow": 524288,
+          "creditPerM": {
+            "input": 0.7,
+            "cached": 0.07,
+            "output": 2.1
+          },
+          "apiPrice": {
+            "input": 0.7,
+            "cached": 0.07,
+            "output": 2.1
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "muse-spark-open",
+          "name": "muse-spark-open",
+          "provider": "Baseten",
+          "tier": null,
+          "contextWindow": 1048576,
+          "creditPerM": {
+            "input": 1.25,
+            "cached": 0.15,
+            "output": 4.25
+          },
+          "apiPrice": {
+            "input": 1.25,
+            "cached": 0.15,
+            "output": 4.25
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "nemotron-3.5-super",
+          "name": "nemotron-3.5-super",
+          "provider": "Ollama Cloud",
+          "tier": null,
+          "contextWindow": 262144,
+          "creditPerM": {
+            "input": 0.19,
+            "cached": 0.025,
+            "output": 0.63
+          },
+          "apiPrice": {
+            "input": 0.19,
+            "cached": 0.025,
+            "output": 0.63
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "nemotron-3-super",
+          "name": "nemotron-3-super",
+          "provider": "NVIDIA",
+          "tier": null,
+          "contextWindow": 262144,
+          "creditPerM": {
+            "input": 0.015,
+            "cached": 0.015,
+            "output": 0.6
+          },
+          "apiPrice": {
+            "input": 0.015,
+            "cached": 0.015,
+            "output": 0.6
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        },
+        {
+          "id": "nemotron-3-ultra",
+          "name": "nemotron-3-ultra",
+          "provider": "NVIDIA",
+          "tier": null,
+          "contextWindow": 131072,
+          "creditPerM": {
+            "input": 0.1,
+            "cached": 0.1,
+            "output": 3
+          },
+          "apiPrice": {
+            "input": 0.1,
+            "cached": 0.1,
+            "output": 3
+          },
+          "pattern": {
+            "input": 850,
+            "cached": 49000,
+            "output": 163
+          },
+          "note": null
+        }
+      ],
+      "peak": {
+        "timezone": "UTC",
+        "peak": {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "windowsUtc": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        "offPeak": {
+          "days": [],
+          "allDay": true
+        },
+        "phaseFactor": {
+          "peak": 1,
+          "off-peak": 0.5
+        },
+        "phaseLabel": {
+          "peak": "Peak",
+          "off-peak": "Off-Peak"
+        },
+        "effectiveFromMs": null
+      }
     }
   ]
 }
