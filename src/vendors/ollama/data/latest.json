@@ -35,7 +35,7 @@
     {
       "id": "beam",
       "name": "beam",
-      "provider": "Ollama Cloud",
+      "provider": "Nebius",
       "tier": null,
       "contextWindow": 1048576,
       "creditPerM": {
@@ -150,9 +150,9 @@
     {
       "id": "ergo",
       "name": "ergo",
-      "provider": "Synthetic",
+      "provider": "Wafer.ai",
       "tier": null,
-      "contextWindow": 524288,
+      "contextWindow": 1048576,
       "creditPerM": {
         "input": 1.1,
         "cached": 0.033,
@@ -357,9 +357,9 @@
     {
       "id": "inkling-2-small",
       "name": "inkling-2-small",
-      "provider": "Thinkingmachines",
+      "provider": "Tinfoil",
       "tier": null,
-      "contextWindow": 1048576,
+      "contextWindow": 524288,
       "creditPerM": {
         "input": 0.3,
         "cached": 0.03,
@@ -587,7 +587,7 @@
     {
       "id": "muse-spark-open",
       "name": "muse-spark-open",
-      "provider": "Baseten",
+      "provider": "Llmgateway Providers",
       "tier": null,
       "contextWindow": 1048576,
       "creditPerM": {
@@ -658,7 +658,7 @@
       "name": "nemotron-3-ultra",
       "provider": "NVIDIA",
       "tier": null,
-      "contextWindow": 131072,
+      "contextWindow": 262144,
       "creditPerM": {
         "input": 0.1,
         "cached": 0.1,
