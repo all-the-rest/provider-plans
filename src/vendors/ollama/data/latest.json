@@ -35,7 +35,7 @@
     {
       "id": "beam",
       "name": "beam",
-      "provider": "Nebius",
+      "provider": "Ollama Cloud",
       "tier": null,
       "contextWindow": 1048576,
       "creditPerM": {
@@ -150,7 +150,7 @@
     {
       "id": "ergo",
       "name": "ergo",
-      "provider": "Wafer.ai",
+      "provider": "Ollama Cloud",
       "tier": null,
       "contextWindow": 1048576,
       "creditPerM": {
@@ -357,9 +357,9 @@
     {
       "id": "inkling-2-small",
       "name": "inkling-2-small",
-      "provider": "Tinfoil",
+      "provider": "Trustedrouter",
       "tier": null,
-      "contextWindow": 524288,
+      "contextWindow": 1048576,
       "creditPerM": {
         "input": 0.3,
         "cached": 0.03,
@@ -587,7 +587,7 @@
     {
       "id": "muse-spark-open",
       "name": "muse-spark-open",
-      "provider": "Llmgateway Providers",
+      "provider": "Ollama Cloud",
       "tier": null,
       "contextWindow": 1048576,
       "creditPerM": {
