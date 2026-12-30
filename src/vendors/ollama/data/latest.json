@@ -150,7 +150,7 @@
     {
       "id": "ergo",
       "name": "ergo",
-      "provider": "Cortecs",
+      "provider": "Aiand",
       "tier": null,
       "contextWindow": 1048576,
       "creditPerM": {
@@ -357,7 +357,7 @@
     {
       "id": "inkling-2-small",
       "name": "inkling-2-small",
-      "provider": "Inference Coop",
+      "provider": "Ezkielyna",
       "tier": null,
       "contextWindow": 524288,
       "creditPerM": {
@@ -587,7 +587,7 @@
     {
       "id": "muse-spark-open",
       "name": "muse-spark-open",
-      "provider": "Baseten",
+      "provider": "Aiand",
       "tier": null,
       "contextWindow": 1048576,
       "creditPerM": {
@@ -658,7 +658,7 @@
       "name": "nemotron-3-ultra",
       "provider": "NVIDIA",
       "tier": null,
-      "contextWindow": 131072,
+      "contextWindow": 262144,
       "creditPerM": {
         "input": 0.1,
         "cached": 0.1,
