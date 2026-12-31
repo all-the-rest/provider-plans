@@ -1,0 +1,34 @@
+name: Validate pull requests
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Install pnpm
+        uses: pnpm/action-setup@v6
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Test scrapers and formulas
+        run: pnpm test
+      - name: Verify offline scraper fixtures
+        run: pnpm scrape:stub
+      - name: Build
+        run: pnpm build
+      - name: Smoke test (dist + preview HTTP)
+        run: pnpm smoke
