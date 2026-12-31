@@ -35,7 +35,7 @@
     {
       "id": "beam",
       "name": "beam",
-      "provider": "Nebius",
+      "provider": "Vercel",
       "tier": null,
       "contextWindow": 1048576,
       "creditPerM": {
@@ -150,7 +150,7 @@
     {
       "id": "ergo",
       "name": "ergo",
-      "provider": "Aiand",
+      "provider": "Ollama Cloud",
       "tier": null,
       "contextWindow": 1048576,
       "creditPerM": {
@@ -175,7 +175,7 @@
       "name": "gemma4",
       "provider": "Google",
       "tier": null,
-      "contextWindow": 131072,
+      "contextWindow": 262144,
       "creditPerM": {
         "input": 0.14,
         "cached": 0.05,
@@ -357,7 +357,7 @@
     {
       "id": "inkling-2-small",
       "name": "inkling-2-small",
-      "provider": "Nvidia",
+      "provider": "Digitalocean",
       "tier": null,
       "contextWindow": 1048576,
       "creditPerM": {
@@ -369,6 +369,29 @@
         "input": 0.3,
         "cached": 0.03,
         "output": 1
+      },
+      "pattern": {
+        "input": 850,
+        "cached": 49000,
+        "output": 163
+      },
+      "note": null
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "name": "kimi-k3.2-flash",
+      "provider": "OpenCode Go",
+      "tier": null,
+      "contextWindow": 1048576,
+      "creditPerM": {
+        "input": 0.3,
+        "cached": 0.006,
+        "output": 1.2
+      },
+      "apiPrice": {
+        "input": 0.3,
+        "cached": 0.006,
+        "output": 1.2
       },
       "pattern": {
         "input": 850,
@@ -587,7 +610,7 @@
     {
       "id": "muse-spark-open",
       "name": "muse-spark-open",
-      "provider": "Nebius",
+      "provider": "Merge Gateway",
       "tier": null,
       "contextWindow": 1048576,
       "creditPerM": {
@@ -658,7 +681,7 @@
       "name": "nemotron-3-ultra",
       "provider": "NVIDIA",
       "tier": null,
-      "contextWindow": 262144,
+      "contextWindow": 131072,
       "creditPerM": {
         "input": 0.1,
         "cached": 0.1,

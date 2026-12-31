@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "id": "ollama-2026-12-31",
+      "date": "2026-12-31",
+      "changes": [
+        {
+          "de": "kimi-k3.2-flash: Modell hinzugefügt (Credits/Token 3e-7/–/0.0000012, API $0.3/–/$1.2 je 1M Token)",
+          "en": "kimi-k3.2-flash: model added (credits/token 3e-7/–/0.0000012, API $0.3/–/$1.2 per 1M tokens)",
+          "kind": "added"
+        }
+      ]
+    },
+    {
       "id": "ollama-2026-12-26",
       "date": "2026-12-26",
       "changes": [
